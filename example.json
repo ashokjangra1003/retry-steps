@@ -1,0 +1,6 @@
+{
+  "base": 20,
+  "cap": 50,
+  "budget": 120,
+  "retries": 5
+}
